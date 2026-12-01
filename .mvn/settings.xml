@@ -29,7 +29,7 @@
     <mirror>
       <id>nexus-public</id>
       <mirrorOf>*</mirrorOf>
-      <url>http://65.0.55.183:8081/repository/maven-public/</url>
+      <url>https://3.109.62.10:8081/repository/maven-public/</url>
     </mirror>
     <!-- Maven 3.8.1+ blocks plain-HTTP repositories by default; Nexus is on HTTP -->
     <mirror>
